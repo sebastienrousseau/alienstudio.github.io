@@ -18,7 +18,7 @@ download: ""
 format-detection: "telephone=no"
 hreflang: "en"
 icon: "https://cloudcdn.pro/alienstudio/v1/logos/alienstudio.svg"
-id: "https://alienstudio.com/about/index.html"
+id: "https://alienstudio.com/about/"
 image_alt: "Logo of Alien Studio: Redefining visual storytelling in the digital age."
 image_height: "100vh"
 image_width: "100vw"
@@ -43,7 +43,7 @@ short_name: "alienstudio"
 subtitle: "An innovative online photographic gallery blending AI with traditional photography to create unique visual experiences."
 theme-color: "253, 106, 19"
 title: "About Alien Studio: Pioneering AI Visual Art & Mission"
-url: "https://alienstudio.com/about/index.html"
+url: "https://alienstudio.com/about/"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 
 # RSS - The RSS feed front matter (YAML).
@@ -90,11 +90,11 @@ twitter_image: "https://cloudcdn.pro/alienstudio/v1/logos/alienstudio.svg"
 twitter_image_alt: "Logo of Alien Studio: Redefining visual storytelling in the digital age."
 twitter_site: "@AlienStudioArt"
 twitter_title: "Alien Studio: AI-Enhanced Art Meets Traditional Photography"
-twitter_url: "https://alienstudio.com/about/index.html"
+twitter_url: "https://alienstudio.com/about/"
 
 # Humans.txt - The Humans.txt front matter (YAML).
 
-author_website: "https://alienstudio.com/about/index.html"
+author_website: "https://alienstudio.com/about/"
 author_twitter: "@AlienStudioArt"
 author_location: "London, UK"
 thanks: "Thanks for reading!"
@@ -137,7 +137,7 @@ Immerse yourself in a world of extraordinary visual experiences. Discover AI-enh
 
 Explore the Odyssey Collection, a vivid journey from India to San Francisco, showcasing the diverse tapestry of global culture and daily life.
 
-[Explore the collection ❯](/odyssey/index.html "The Odyssey Collection")
+[Explore the collection ❯](/odyssey/ "The Odyssey Collection")
 
 [Visit Alien Studio's Odyssey Collection on Etsy ❯](https://www.etsy.com/shop/AlienStudioShop "Visit Alien Studio's Odyssey Collection on Etsy")
 
@@ -149,7 +149,7 @@ Explore the Odyssey Collection, a vivid journey from India to San Francisco, sho
 
 Explore the Ethereal Collection, where surreal art and photorealism converge, inspired by Odilon Redon's dream-like worlds.
 
-[Explore the collection ❯](/ethereal/index.html "The Ethereal Collection")
+[Explore the collection ❯](/ethereal/ "The Ethereal Collection")
 
 [Visit Alien Studio's Ethereal Collection on Etsy ❯](https://www.etsy.com/shop/AlienStudioShop "Visit Alien Studio's Ethereal Collection on Etsy")
 
@@ -161,7 +161,7 @@ Explore the Ethereal Collection, where surreal art and photorealism converge, in
 
 The Metropolis Collection celebrates a groundbreaking journey into the world of dynamic street photography, inspired by the iconic style of William Klein.
 
-[Explore the collection ❯](/metropolis/index.html "The Metropolis Collection")
+[Explore the collection ❯](/metropolis/ "The Metropolis Collection")
 
 [Visit Alien Studio Shop on Etsy ❯](https://www.etsy.com/shop/AlienStudioShop "Visit Alien Studio Shop on Etsy")
 
@@ -173,7 +173,7 @@ The Metropolis Collection celebrates a groundbreaking journey into the world of 
 
 The Radiance Collection is a testament to life's ephemeral beauty, inspired by Mike Monaghan's sunset photography.
 
-[Explore the collection ❯](/radiance/index.html "The Radiance Collection")
+[Explore the collection ❯](/radiance/ "The Radiance Collection")
 
 [Visit Alien Studio Shop on Etsy ❯](https://www.etsy.com/shop/AlienStudioShop "Visit Alien Studio Shop on Etsy")
 
@@ -185,7 +185,7 @@ The Radiance Collection is a testament to life's ephemeral beauty, inspired by M
 
 Explore Kruger National Park at sunset in high-res photos. Witness stunning wildlife and landscapes in a visual journey.
 
-[Explore the collection ❯](/savanna/index.html "The Savanna Collection")
+[Explore the collection ❯](/savanna/ "The Savanna Collection")
 
 [Visit Alien Studio Shop on Etsy ❯](https://www.etsy.com/shop/AlienStudioShop "Visit Alien Studio Shop on Etsy")
 
@@ -197,7 +197,7 @@ Explore Kruger National Park at sunset in high-res photos. Witness stunning wild
 
 Serenity is a groundbreaking photo collection that seamlessly blends the artistry of Tatiana Skorokhod’s still life photography with modern themes of AI, perception, and solitude.
 
-[Explore the collection ❯](/serenity/index.html "The Serenity Collection")
+[Explore the collection ❯](/serenity/ "The Serenity Collection")
 
 [Visit Alien Studio Shop on Etsy ❯](https://www.etsy.com/shop/AlienStudioShop "Visit Alien Studio Shop on Etsy")
 
@@ -209,7 +209,7 @@ Serenity is a groundbreaking photo collection that seamlessly blends the artistr
 
 The Xǐqìng Collection is a a photo collection inspired by Lu Shengzhong, capturing Chinese New Year's spirit through paper-cut dragons and cultural narratives.
 
-[Explore the collection ❯](/xiqing/index.html "The Xǐqìng Collection")
+[Explore the collection ❯](/xiqing/ "The Xǐqìng Collection")
 
 [Visit Alien Studio's Xǐqìng Collection on Etsy ❯](https://www.etsy.com/shop/AlienStudioShop "Visit Alien Studio's Xǐqìng Collection on Etsy")
 
@@ -233,5 +233,5 @@ We invite you to [connect with us][00] to learn more about our work or explore p
 
 <hr class="my-5">
 
-[00]: /contact/index.html "Contact Us"
+[00]: /contact/ "Contact Us"
 [divider]: https://cloudcdn.pro/common/images/elements/divider.svg "Divider Image"

@@ -18,7 +18,7 @@ format-detection: "telephone=no"
 form-id: "xleqdbop"
 hreflang: "en"
 icon: "https://cloudcdn.pro/alienstudio/v1/logos/alienstudio.svg"
-id: "https://alienstudio.com/contact/index.html"
+id: "https://alienstudio.com/contact/"
 image_alt: "Logo of Alien Studio: Redefining visual storytelling in the digital age."
 image_height: "100vh"
 image_width: "100vw"
@@ -44,7 +44,7 @@ short_name: "alienstudio"
 subtitle: "Want to know more about Alien Studio? Let’s connect!"
 theme-color: "255, 192, 8"
 title: "Contact Alien Studio: Art Acquisitions & Inquiries"
-url: "https://alienstudio.com/contact/index.html"
+url: "https://alienstudio.com/contact/"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 
 # RSS - The RSS feed front matter (YAML).
@@ -94,7 +94,7 @@ twitter_url: "https://alienstudio.com/"
 
 # Humans.txt - The Humans.txt front matter (YAML).
 
-author_website: "https://alienstudio.com/contact/index.html"
+author_website: "https://alienstudio.com/contact/"
 author_twitter: "@AlienStudioArt"
 author_location: "London, UK"
 thanks: "Thanks for reading!"
@@ -109,6 +109,6 @@ We would love to hear from you, whether you have any questions about our distinc
 
 ## Privacy Notice
 
-We are committed to protecting your personal data. Your personal data will only be used to fulfil your information requests. This data is used exclusively for communicating with you about your inquiries. We retain your personal data only as long as necessary to address your request and we will delete it following the completion of the response. For comprehensive details on data usage and your rights, please refer to our [Privacy Policy](/privacy/index.html).
+We are committed to protecting your personal data. Your personal data will only be used to fulfil your information requests. This data is used exclusively for communicating with you about your inquiries. We retain your personal data only as long as necessary to address your request and we will delete it following the completion of the response. For comprehensive details on data usage and your rights, please refer to our [Privacy Policy](/privacy/).
 
 ## Contact Form

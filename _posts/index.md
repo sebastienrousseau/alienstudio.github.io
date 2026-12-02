@@ -143,7 +143,7 @@ Immerse yourself in a world of extraordinary visual experiences. Discover AI-enh
 
 Explore Kruger National Park at sunset in high-res photos. Witness stunning wildlife and landscapes in a visual journey.
 
-[Explore the collection ❯](/savanna/index.html "The Savanna Collection")
+[Explore the collection ❯](/savanna/ "The Savanna Collection")
 
 <hr class="my-5">
 
@@ -153,7 +153,7 @@ Explore Kruger National Park at sunset in high-res photos. Witness stunning wild
 
 Explore Xǐqìng, a photo collection inspired by Lu Shengzhong, capturing Chinese New Year's spirit through paper-cut dragons and cultural narratives.
 
-[Explore the collection ❯](/xiqing/index.html "The Xǐqìng Collection")
+[Explore the collection ❯](/xiqing/ "The Xǐqìng Collection")
 
 [Visit Alien Studio's Xǐqìng Collection on Etsy ❯](https://www.etsy.com/shop/AlienStudioShop "Visit Alien Studio's Xǐqìng Collection on Etsy")
 
@@ -165,7 +165,7 @@ Explore Xǐqìng, a photo collection inspired by Lu Shengzhong, capturing Chines
 
 Explore the Odyssey Collection, a vivid journey from India to San Francisco, showcasing the diverse tapestry of global culture and daily life.
 
-[Explore the collection ❯](/odyssey/index.html "The Odyssey Collection")
+[Explore the collection ❯](/odyssey/ "The Odyssey Collection")
 
 [Visit Alien Studio's Odyssey Collection on Etsy ❯](https://www.etsy.com/shop/AlienStudioShop "Visit Alien Studio's Odyssey Collection on Etsy")
 
@@ -177,7 +177,7 @@ Explore the Odyssey Collection, a vivid journey from India to San Francisco, sho
 
 Explore the Ethereal Collection, where surreal art and photorealism converge, inspired by Odilon Redon's dream-like worlds.
 
-[Explore the collection ❯](/ethereal/index.html "The Ethereal Collection")
+[Explore the collection ❯](/ethereal/ "The Ethereal Collection")
 
 [Visit Alien Studio's Ethereal Collection on Etsy ❯](https://www.etsy.com/shop/AlienStudioShop "Visit Alien Studio's Ethereal Collection on Etsy")
 
@@ -189,7 +189,7 @@ Explore the Ethereal Collection, where surreal art and photorealism converge, in
 
 The Metropolis Collection celebrates a groundbreaking journey into the world of dynamic street photography, inspired by the iconic style of William Klein.
 
-[Explore the collection ❯](/metropolis/index.html "The Metropolis Collection")
+[Explore the collection ❯](/metropolis/ "The Metropolis Collection")
 
 [Visit Alien Studio's Metropolis Collection on Etsy ❯](https://www.etsy.com/shop/AlienStudioShop "Visit Alien Studio's Metropolis Collection on Etsy")
 
@@ -201,7 +201,7 @@ The Metropolis Collection celebrates a groundbreaking journey into the world of 
 
 The Radiance Collection is a testament to life's ephemeral beauty, inspired by Mike Monaghan's sunset photography.
 
-[Explore the collection ❯](/radiance/index.html "The Radiance Collection")
+[Explore the collection ❯](/radiance/ "The Radiance Collection")
 
 [Visit Alien Studio's Radiance Collection on Etsy ❯](https://www.etsy.com/shop/AlienStudioShop?section_id=47064782 "Visit Alien Studio's Radiance Collection on Etsy")
 
@@ -213,7 +213,7 @@ The Radiance Collection is a testament to life's ephemeral beauty, inspired by M
 
 Serenity is a groundbreaking photo collection that seamlessly blends the artistry of Tatiana Skorokhod’s still life photography with modern themes of AI, perception, and solitude.
 
-[Explore the collection ❯](/serenity/index.html "The Serenity Collection")
+[Explore the collection ❯](/serenity/ "The Serenity Collection")
 
 [Visit Alien Studio's Serenity Collection on Etsy ❯](https://www.etsy.com/shop/AlienStudioShop "Visit Alien Studio's Serenity Collection on Etsy")
 
