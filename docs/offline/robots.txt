@@ -1,2 +1,2 @@
 User-agent: *
-Sitemap: https://alienstudio.com/offline/index.html/sitemap.xml
+Sitemap: https://alienstudio.com/offline/sitemap.xml
