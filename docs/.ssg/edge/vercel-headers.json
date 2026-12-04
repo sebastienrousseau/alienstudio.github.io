@@ -50,7 +50,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-ZFZ4gjr6/25d0eJYG2GZsJlU3KL1gxqkZ42zjUKsehE=' 'sha256-5xUohFcMhPzwu0qIUvjNB9i9xSrkgNM1p8wam+PZkng='; style-src 'self'; img-src 'self' https: data:; font-src 'self' https:; connect-src 'self'; frame-ancestors 'none'"
+          "value": "default-src 'self'; script-src 'self' 'sha256-WObbB8SxwrfR7skUygIzN7dE2mMjkA6B85nVDtihcH0=' 'sha256-5xUohFcMhPzwu0qIUvjNB9i9xSrkgNM1p8wam+PZkng='; style-src 'self'; img-src 'self' https: data:; font-src 'self' https:; connect-src 'self'; frame-ancestors 'none'"
         }
       ],
       "source": "/404/"
@@ -59,7 +59,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-VehNROKMnyPVFyp+8QZsBaVNScSa0YMqBScQ5SvaiTg=' 'sha256-I3FbcvnN8Xv4OtnAFbrdEgSm/emdxYPW9N42wWMvEVU='; style-src 'self'; img-src 'self' https: data:; font-src 'self' https:; connect-src 'self'; frame-ancestors 'none'"
+          "value": "default-src 'self'; script-src 'self' 'sha256-cFG1GLfT94fDIcDh+dWye93FHqSe5Gzqh+g/oSfnxJI=' 'sha256-I3FbcvnN8Xv4OtnAFbrdEgSm/emdxYPW9N42wWMvEVU='; style-src 'self'; img-src 'self' https: data:; font-src 'self' https:; connect-src 'self'; frame-ancestors 'none'"
         }
       ],
       "source": "/about/"
@@ -68,7 +68,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-ejCI7tmGhMwp0j/98C5MLMBMj5S/kqCNigJD5zgsoKY=' 'sha256-5kZO63YBghm+6+mBmX5oFzNUwYGB86lRxp5BS/DnrkA='; style-src 'self'; img-src 'self' https: data:; font-src 'self' https:; connect-src 'self'; frame-ancestors 'none'"
+          "value": "default-src 'self'; script-src 'self' 'sha256-jjBhUNI6DgiZKHyy1KxosUdyrvHUlZTYsJwOsHT81oo=' 'sha256-5kZO63YBghm+6+mBmX5oFzNUwYGB86lRxp5BS/DnrkA='; style-src 'self'; img-src 'self' https: data:; font-src 'self' https:; connect-src 'self'; frame-ancestors 'none'"
         }
       ],
       "source": "/accessibility/"
@@ -95,7 +95,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-sK8bswx1YjjMI7Mr6V35CHI8o9Sn1AaAwu7s3BpXYSU=' 'sha256-bEVPmi70YCEzC9Yn8pGF3w2hBXJ6gdAJYpqwGkbLj8Y='; style-src 'self'; img-src 'self' https: data:; font-src 'self' https:; connect-src 'self'; frame-ancestors 'none'"
+          "value": "default-src 'self'; script-src 'self' 'sha256-9ybbl4Hob6hrk2OOVsoQiXVVAlxgqmDt+O3oa9Mzw7w=' 'sha256-bEVPmi70YCEzC9Yn8pGF3w2hBXJ6gdAJYpqwGkbLj8Y='; style-src 'self'; img-src 'self' https: data:; font-src 'self' https:; connect-src 'self'; frame-ancestors 'none'"
         }
       ],
       "source": "/ethereal/"
@@ -131,7 +131,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-YnUef7jA7w9lB79pt8EzA5CEytF7AgiR/JXKKXDt0aE=' 'sha256-AnS1IVJAqR/x28FGnanIyGHVjkKJtevX/t/EbaeqxAA='; style-src 'self'; img-src 'self' https: data:; font-src 'self' https:; connect-src 'self'; frame-ancestors 'none'"
+          "value": "default-src 'self'; script-src 'self' 'sha256-kYayUGdP137lsNSBdfgkynxAVCx25cy9PUCWBel7Amw=' 'sha256-AnS1IVJAqR/x28FGnanIyGHVjkKJtevX/t/EbaeqxAA='; style-src 'self'; img-src 'self' https: data:; font-src 'self' https:; connect-src 'self'; frame-ancestors 'none'"
         }
       ],
       "source": "/offline/"
@@ -149,7 +149,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-MBMxH5YpA7QcevOiAuL+HLiFU08YcdffUlUOAEHZVb4=' 'sha256-dlp866Z5cyBQLSQn0PsbgaWhuh2BwS499hRCnU/gWis='; style-src 'self'; img-src 'self' https: data:; font-src 'self' https:; connect-src 'self'; frame-ancestors 'none'"
+          "value": "default-src 'self'; script-src 'self' 'sha256-Uz0+bL3171MdkLyGlVFsK6nhOBo9Bzeo4BGeqSB6C9U=' 'sha256-dlp866Z5cyBQLSQn0PsbgaWhuh2BwS499hRCnU/gWis='; style-src 'self'; img-src 'self' https: data:; font-src 'self' https:; connect-src 'self'; frame-ancestors 'none'"
         }
       ],
       "source": "/radiance/"
@@ -167,7 +167,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-djFF+76iEbMunnbUhmvJ1OyVVMl4Qr7kQSR7zca7/D4=' 'sha256-iMxu2afyeD96Uxngdb+gY793rwhxenALmqPHESbtwIA='; style-src 'self'; img-src 'self' https: data:; font-src 'self' https:; connect-src 'self'; frame-ancestors 'none'"
+          "value": "default-src 'self'; script-src 'self' 'sha256-C5FxHg/HCGN9kK1vAnI6lE3BdwPgYuDzAhHFK0b8DmY=' 'sha256-iMxu2afyeD96Uxngdb+gY793rwhxenALmqPHESbtwIA='; style-src 'self'; img-src 'self' https: data:; font-src 'self' https:; connect-src 'self'; frame-ancestors 'none'"
         }
       ],
       "source": "/serenity/"

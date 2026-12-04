@@ -36,6 +36,9 @@ jobs:
             node -e "JSON.parse(require('fs').readFileSync('config/ssg.json', 'utf8')); console.log('config/ssg.json is valid JSON');"
           fi
 
+      - name: Canonical URLs, sitemap, hreflang and og:url
+        run: python3 scripts/check-seo.py docs https://alienstudio.com
+
       - name: Run Deterministic Branch Hygiene Check
         run: |
           if [ -f scripts/prune-branches.sh ]; then
