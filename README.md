@@ -129,11 +129,15 @@ assets (`wrangler.jsonc`, `.github/workflows/deploy-cloudflare.yml`):
 - a push to `main` deploys production at alienstudio.com.
 
 `worker/notFound.js` answers unknown paths with the 404 page and a 404
-status. ssg's `_headers` is not published: Cloudflare injects an inline
-bot-detection script that its CSP would block, so each page's meta CSP
-governs.
+status, and `docs/_headers` (written by ssg) adds the security headers.
 CI fails when the ssg pin is not the latest release or did not build
 `docs/` (`scripts/check-ssg-pin.py`), and runs axe-core on every page.
+
+Every page's CSP allows only same-origin scripts. If Cloudflare Bot
+Fight Mode (JavaScript detections) is on for the zone, Cloudflare injects
+an inline script that changes on every request, so no CSP hash can allow
+it: the browser blocks it and logs an error. Keep JavaScript detections
+off for alienstudio.com.
 
 ---
 
