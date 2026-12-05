@@ -129,7 +129,9 @@ assets (`wrangler.jsonc`, `.github/workflows/deploy-cloudflare.yml`):
 - a push to `main` deploys production at alienstudio.com.
 
 `worker/notFound.js` answers unknown paths with the 404 page and a 404
-status, and `docs/_headers` (written by ssg) adds the security headers.
+status. ssg's `_headers` is not published: Cloudflare injects an inline
+bot-detection script that its CSP would block, so each page's meta CSP
+governs.
 CI fails when the ssg pin is not the latest release or did not build
 `docs/` (`scripts/check-ssg-pin.py`), and runs axe-core on every page.
 

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0 OR MIT
-# Semantic Version: v0.0.3
+# Semantic Version: v0.0.4
 .PHONY: all build audit test contrast validate seo compress prune clean help
 
 all: build
@@ -27,6 +27,12 @@ build:
 	@echo alienstudio.com > docs/CNAME
 	@# ssg's build caches and sidecars are not part of the site.
 	@rm -rf docs/.meta docs/.ssg docs/.ssg-cache docs/.ssg-plugin-cache.json
+	@# Cloudflare applies _headers, and ssg's CSP there allows only 'self'
+	@# scripts. This zone injects Cloudflare's inline bot-detection script
+	@# into every page, so that policy blocks it and each page logs a CSP
+	@# error (a Lighthouse Best Practices failure). Ship without it; the
+	@# pages' meta CSP, which allows it, stays in force (ssg plan F46).
+	@rm -f docs/_headers
 
 audit: contrast validate seo
 	@if pa11y-ci --version >/dev/null 2>&1; then \
