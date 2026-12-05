@@ -19,12 +19,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Code
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "20"
+          node-version: "22"
 
       - name: Install Audit Tooling
         run: |
@@ -36,6 +38,16 @@ jobs:
             node -e "JSON.parse(require('fs').readFileSync('config/ssg.json', 'utf8')); console.log('config/ssg.json is valid JSON');"
           fi
 
+      - name: Setup Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: ssg pin is the latest release and built docs/
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/check-ssg-pin.py
+
       - name: Canonical URLs, sitemap, hreflang and og:url
         run: python3 scripts/check-seo.py docs https://alienstudio.com
 
@@ -45,3 +57,12 @@ jobs:
             chmod +x scripts/prune-branches.sh
             DRY_RUN=true bash scripts/prune-branches.sh origin
           fi
+
+      - name: Accessibility (axe-core, rendered)
+        run: |
+          npm install --no-save puppeteer-core@23 axe-core@4
+          ( cd docs && python3 -m http.server 8099 >/tmp/httpd.log 2>&1 & )
+          sleep 3
+          CHROME_PATH="$(command -v google-chrome || command -v google-chrome-stable || command -v chromium-browser || command -v chromium)"
+          echo "Using Chrome at: $CHROME_PATH"
+          CHROME_PATH="$CHROME_PATH" node scripts/a11y-axe.mjs http://localhost:8099 docs
