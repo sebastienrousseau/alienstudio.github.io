@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sebastienrousseau/alienstudio.github.io/actions"><img src="https://img.shields.io/github/actions/workflow/status/sebastienrousseau/alienstudio.github.io/ci.yml?style=for-the-badge&logo=github" alt="Build" /></a>
+  <a href="https://github.com/sebastienrousseau/alienstudio.github.io/actions"><img src="https://img.shields.io/github/actions/workflow/status/sebastienrousseau/alienstudio.github.io/quality-gate.yml?style=for-the-badge&logo=github" alt="Build" /></a>
   <a href="https://github.com/sebastienrousseau/alienstudio.github.io/releases"><img src="https://img.shields.io/github/v/release/sebastienrousseau/alienstudio.github.io?style=for-the-badge&color=fc8d62&logo=git" alt="Release" /></a>
-  <a href="https://static-site-generator.com/"><img src="https://img.shields.io/badge/SSG-0.0.63-66c2a5?style=for-the-badge&labelColor=555555&logo=rust" alt="Built with SSG" /></a>
+  <a href="https://static-site-generator.com/"><img src="https://img.shields.io/badge/SSG-0.0.77-66c2a5?style=for-the-badge&labelColor=555555&logo=rust" alt="Built with SSG" /></a>
   <a href="https://scorecard.dev/viewer/?uri=github.com/sebastienrousseau/alienstudio.github.io"><img src="https://img.shields.io/ossf-scorecard/github.com/sebastienrousseau/alienstudio.github.io?style=for-the-badge&label=OpenSSF%20Scorecard&logo=openssf" alt="OpenSSF Scorecard" /></a>
 </p>
 
@@ -35,6 +35,7 @@
 **Operational**
 
 - [Development](#development) — make targets, quality gates, and automated testing
+- [Deployment](#deployment) — Cloudflare Workers static assets
 - [Security](#security) — Subresource Integrity (SRI) and Content Security Policy (CSP)
 - [License](#license) — dual Apache-2.0 and MIT licensing
 
@@ -52,10 +53,11 @@
 
 ### Prerequisites
 
-Ensure you have `ssg` installed via Cargo:
+The ssg version is pinned in `mise.toml`. Install it with
+[mise](https://mise.jdx.dev/):
 
 ```bash
-cargo install ssg
+mise install
 ```
 
 ### Local Build & Development
@@ -66,10 +68,7 @@ Clone the repository and compile the static assets:
 git clone https://github.com/sebastienrousseau/alienstudio.github.io.git
 cd alienstudio.github.io
 
-# Compile with Static Site Generator (SSG)
-ssg build -f ssg.toml
-
-# Or use the repository build target
+# Build into public/ and publish a fresh copy in docs/
 make build
 
 # Preview the compiled site
@@ -111,12 +110,28 @@ The generated site is checked with SSG's 10-pillar quality gate, axe across desk
 Run automated regression tests and the 10-pillar quality audit:
 
 ```bash
-# Compile through the locally installed SSG
+# Build with the ssg pinned in mise.toml
 make build
 
 # Run contrast, frontmatter, and regression gates
 make audit
 ```
+
+---
+
+## Deployment
+
+The committed site in `docs/` is served from Cloudflare Workers static
+assets (`wrangler.jsonc`, `.github/workflows/deploy-cloudflare.yml`):
+
+- a pull request dry-runs the deploy, with no credentials;
+- a push to a `feat/**` branch deploys a preview to workers.dev;
+- a push to `main` deploys production at alienstudio.com.
+
+`worker/notFound.js` answers unknown paths with the 404 page and a 404
+status, and `docs/_headers` (written by ssg) adds the security headers.
+CI fails when the ssg pin is not the latest release or did not build
+`docs/` (`scripts/check-ssg-pin.py`), and runs axe-core on every page.
 
 ---
 

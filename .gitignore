@@ -81,3 +81,8 @@ typings/
 yarn-debug.log*
 yarn-error.log*
 yarn.lock
+
+# Build output (docs/ holds the published copy)
+public/
+# Wrangler local state
+.wrangler/

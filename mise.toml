@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+# Toolchain for this site. The ssg pin is the single source of truth:
+# CI reads it from here (.github/workflows/*.yml), so local builds and
+# deploys use the same generator. Bump it to each new ssg release.
+[tools]
+"cargo:ssg" = "0.0.77"
