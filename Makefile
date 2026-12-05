@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0 OR MIT
-# Semantic Version: v0.0.2
+# Semantic Version: v0.0.3
 .PHONY: all build audit test contrast validate seo compress prune clean help
 
 all: build
@@ -15,16 +15,18 @@ help:
 	@echo "  make prune      - Deterministically delete merged local/remote branches"
 	@echo "  make clean      - Remove build artifacts and temporary files"
 
+# Build with the ssg pinned in mise.toml (mise install puts it on PATH)
+# into public/ (not committed), then publish a fresh copy in docs/.
 build:
-	@if command -v ssg >/dev/null 2>&1; then \
-		ssg build -f ssg.toml; \
-	elif [ -x "/Users/seb/Code/Public/Rust/static-site-generator/target/release/ssg" ]; then \
-		/Users/seb/Code/Public/Rust/static-site-generator/target/release/ssg build -f ssg.toml; \
-	elif [ -x "$$HOME/.cargo/bin/ssg" ]; then \
-		"$$HOME/.cargo/bin/ssg" build -f ssg.toml; \
-	else \
-		echo "SSG is not installed locally" >&2; exit 1; \
-	fi
+	@command -v ssg >/dev/null 2>&1 || { echo "ssg required: mise install (ssg is pinned in mise.toml)"; exit 1; }
+	@rm -rf public
+	@ssg build -f ssg.toml
+	@# docs/ is rebuilt from scratch so no stale fingerprinted file is served.
+	@rm -rf docs && mkdir docs && cp -R public/. docs/
+	@# ssg writes CNAME as a DNS zone line; keep the bare host.
+	@echo alienstudio.com > docs/CNAME
+	@# ssg's build caches and sidecars are not part of the site.
+	@rm -rf docs/.meta docs/.ssg docs/.ssg-cache docs/.ssg-plugin-cache.json
 
 audit: contrast validate seo
 	@if pa11y-ci --version >/dev/null 2>&1; then \
